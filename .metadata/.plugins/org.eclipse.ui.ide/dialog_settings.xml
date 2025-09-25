@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="ExternalProjectImportWizard">
+		<item key="WizardProjectsImportPage.STORE_NESTED_PROJECTS" value="false"/>
+		<item key="WizardProjectsImportPage.STORE_COPY_PROJECT_ID" value="false"/>
+		<item key="WizardProjectsImportPage.STORE_ARCHIVE_SELECTED" value="false"/>
+		<item key="WizardProjectsImportPage.STORE_CLOSE_CREATED_PROJECTS_ID" value="false"/>
+		<item key="WizardProjectsImportPage.STORE_HIDE_CONFLICTING_PROJECTS_ID" value="false"/>
+		<list key="WizardProjectsImportPage.STORE_DIRECTORIES">
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/Proyecto"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/Proyecto1"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Ene27_Ejemplo6(Trabajador)"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Ene27_Ejemplo5(Estudiante)"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_SolucionQuiz1_2"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_SolucionQuiz1"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Practica3"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Practica2"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Práctica1"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_NotasClase_MathRandom"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_NotasClase"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_MathClass"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Interfaz2"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Interfaz1"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Fechas"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Feb17_Ejemplo1(Ficheros)"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Feb10_Ejemplo1(Enum)"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Feb9_Tarea"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Feb9_Ejemplo3(Herencia)"/>
+			<item value="/Users/loperatomas410/Documents/Programación/Estructuras de Datos/EDD_Feb9_Ejemplo2(Exception)"/>
+		</list>
+		<list key="WizardProjectsImportPage.STORE_ARCHIVES">
+			<item value=""/>
+		</list>
+	</section>
+	<section name="NewWizardAction">
+		<item key="NewWizardSelectionPage.STORE_SELECTED_ID" value="org.eclipse.jdt.ui.wizards.JavaProjectWizard"/>
+		<list key="NewWizardSelectionPage.STORE_EXPANDED_CATEGORIES_ID">
+			<item value="org.eclipse.jdt.ui.java"/>
+		</list>
+	</section>
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="/Users/loperatomas410/Downloads/Final2020"/>
+			<item value="/Users/loperatomas410/Downloads/EDA"/>
+		</list>
+	</section>
+</section>

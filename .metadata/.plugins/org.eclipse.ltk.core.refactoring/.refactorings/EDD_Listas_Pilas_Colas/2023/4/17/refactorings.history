@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;NodoL&apos; to &apos;ListaSimpleEnlazada&apos;&#x0A;- Original project: &apos;EDD_Listas_Pilas_Colas&apos;&#x0A;- Original element: &apos;NodoL&apos;&#x0A;- Renamed element: &apos;ListaSimpleEnlazada&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;NodoL&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;{NodoL.java[NodoL" matchStrategy="1" name="ListaSimpleEnlazada" qualified="false" references="true" similarDeclarations="false" stamp="1682610111558" textual="false" version="1.0"/>
+</session>

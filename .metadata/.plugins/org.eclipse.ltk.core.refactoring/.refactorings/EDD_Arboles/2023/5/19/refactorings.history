@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;ABB&apos; to &apos;Principal&apos;&#x0A;- Original project: &apos;EDD_Arboles&apos;&#x0A;- Original element: &apos;EDD_Arboles/src/ABB&apos;&#x0A;- Renamed element: &apos;EDD_Arboles/src/Principal&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;ABB&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;ABB" name="Principal" qualified="false" references="true" stamp="1683816075271" textual="false" version="1.0"/>
+</session>

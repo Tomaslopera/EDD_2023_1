@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Persona2.java&apos; to &apos;EDD_Final/src&apos;&#x0A;- Original project: &apos;EDD_Listas_Pilas_Colas&apos;&#x0A;- Destination element: &apos;EDD_Final/src&apos;&#x0A;- Original element: &apos;Persona2.java&apos;" description="Copy compilation unit" destination="=EDD_Final/src" element1="/src&lt;{Persona2.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1685485443409" units="1" version="1.0"/>
+</session>

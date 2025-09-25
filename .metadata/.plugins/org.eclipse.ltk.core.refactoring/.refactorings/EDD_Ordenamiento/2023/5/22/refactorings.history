@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Ordenamiento.java&apos; to &apos;EDD_Final/src/(default package)&apos;&#x0A;- Original project: &apos;EDD_Ordenamiento&apos;&#x0A;- Destination element: &apos;EDD_Final/src/(default package)&apos;&#x0A;- Original element: &apos;Ordenamiento.java&apos;" description="Copy compilation unit" destination="=EDD_Final/src&lt;" element1="/src&lt;{Ordenamiento.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1685485482933" units="1" version="1.0"/>
+</session>

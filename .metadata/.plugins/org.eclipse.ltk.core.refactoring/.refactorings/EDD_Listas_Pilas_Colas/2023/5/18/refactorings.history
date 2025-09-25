@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;ListIterator.java&apos; to &apos;ListIteratorEjemplo.java&apos;&#x0A;- Original project: &apos;EDD_Listas_Pilas_Colas&apos;&#x0A;- Original element: &apos;ListIterator.java&apos;&#x0A;- Renamed element: &apos;ListIteratorEjemplo.java&apos;" description="Rename compilation unit &apos;ListIterator.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;{ListIterator.java" name="ListIteratorEjemplo.java" references="false" stamp="1683210060617" version="1.0"/>
+</session>
